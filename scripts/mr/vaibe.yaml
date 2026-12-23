@@ -1,0 +1,11 @@
+schema: {kind: Script, version: 1.0}
+name: mr
+summary: Prepare and submit draft merge requests from an authorized caller.
+script:
+  runtime: starlark
+  main: main.star
+  commands:
+    preview: {summary: Construct a draft from validated review data}
+    lookup: {summary: Find an existing merge request for the supplied branch}
+    create: {summary: Submit one authorized draft after rechecking the destination}
+    discuss: {summary: Synchronize authorized questions and replies on this draft}

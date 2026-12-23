@@ -1,0 +1,13 @@
+schema:
+  kind: Package
+  version: 1.0
+name: gitlab
+version: 0.1.0
+protocol: 1
+package:
+  scripts:
+    directory: ./scripts/
+  rules:
+    directory: ./rules/
+  skills:
+    directory: ./skills/

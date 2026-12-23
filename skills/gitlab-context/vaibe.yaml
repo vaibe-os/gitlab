@@ -1,0 +1,8 @@
+schema:
+  kind: Skill
+  version: 1.0
+name: gitlab-context
+summary: Load the current user's linked GitLab issue context without changing files or statuses.
+version: 0.2.0
+skill:
+  main: SKILL.md

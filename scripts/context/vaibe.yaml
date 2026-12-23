@@ -1,0 +1,13 @@
+schema: {kind: Script, version: 1.0}
+name: context
+summary: Read linked gitlab issues
+script:
+  runtime: starlark
+  main: main.star
+  commands:
+    get:
+      summary: Read linked issues with --task <directory>
+    check:
+      summary: Verify fields and status with --task <directory>
+    login:
+      summary: Save a personal token with --host https://server [--replace]
