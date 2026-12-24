@@ -2,7 +2,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/vaibe-os/gitlab)](https://github.com/vaibe-os/gitlab/releases/latest) ![Build not configured](https://img.shields.io/badge/build-not_configured-lightgrey)
 
-This package connects vAIbe-OS projects and workflows to GitLab. Today, agents can read linked issues across servers and Core can delegate a draft merge request to the GitLab adapter.
+This package connects vAIbe-OS projects and workflows to GitLab. Today, agents can read linked issues across servers and the team server can publish an existing message branch as a draft merge request.
 
 In an instance with project-management, install the tagged package from GitHub.
 
@@ -11,7 +11,7 @@ vaibe package install github.com/vaibe-os/gitlab@v0.1.0
 vaibe instance guards
 ```
 
-For local development, use `vaibe package install <path-to-gitlab>` in a separate instance. Use CLI v0.1.0, core v0.1.0 and project-management v0.1.0. Scripts run inside vaibe on demand.
+For local development, use `vaibe package install <path-to-gitlab>` in a separate instance. Use matching development revisions for the device workflow. Scripts run inside vaibe on demand.
 
 ## Link a task
 
@@ -53,6 +53,6 @@ Run `VAIBE_TEST_PACKAGES=/path/to/workspace go test -count=1 ./internal/app/run/
 
 ## Draft merge requests
 
-The `mr` adapter accepts scoped lookup, preview, create and discuss requests from a trusted caller. It cannot read inboxes or select recipients. See the [Core server mailbox](https://github.com/vaibe-os/core/blob/main/docs/mailbox.md) for deployment and commands.
+For current team work use the [device workflow](skills/gitlab-context/SKILL.md#hand-a-document-to-a-team). The standalone `mr` adapter accepts scoped lookup, preview, create and discuss requests from a trusted caller. It cannot read inboxes or select recipients. See the [Core server mailbox](https://github.com/vaibe-os/core/blob/main/docs/mailbox.md) for deployment and commands.
 
 [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)

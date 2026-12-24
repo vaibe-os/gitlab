@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Keep full task documents and corrections in the shared conversation and reuse the receiving draft across retries.
+
 ## [0.1.0] — 2026-12-23
 
 ### Added
