@@ -7,11 +7,11 @@ This package connects vAIbe-OS projects and workflows to GitLab. Today, agents c
 In an instance with project-management, install the tagged package from GitHub.
 
 ```sh
-vaibe package install github.com/vaibe-os/gitlab@v0.1.0
+vaibe package install github.com/vaibe-os/gitlab@v0.2.0
 vaibe instance guards
 ```
 
-For local development, use `vaibe package install <path-to-gitlab>` in a separate instance. Use matching development revisions for the device workflow. Scripts run inside vaibe on demand.
+For local development, use `vaibe package install <path-to-gitlab>` in a separate instance. Use v0.2.0 of the CLI, server and packages for the device workflow. Scripts run inside vaibe on demand.
 
 ## Link a task
 
